@@ -1,12 +1,13 @@
 const CACHE_NAME = "meu-cache-v1";
 
 const urlsToCache = [
-  "/",
-  "/index.html",
-  "/style.css",
-  "/main.js",
-  "/firebaseConfig.js",
-  "https://cdn.jsdelivr.net/npm/chart.js"
+  "./",
+  "./index.html",
+  "./style.css",
+  "./main.js",
+  "./firebaseConfig.js",
+  "./app.js",
+  "./manifest.json"
 ];
 
 // Instalação
